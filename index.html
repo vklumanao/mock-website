@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Vicryl Lumanao — Portfolio (Test)</title>
+    <link rel="stylesheet" href="styles.css" />
+    <meta
+      name="description"
+      content="A minimal portfolio used for testing Chrome extension HTML/CSS/JS extraction."
+    />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container">
+        <a class="logo" href="#">Vicryl</a>
+        <button
+          id="nav-toggle"
+          aria-label="Toggle navigation"
+          aria-expanded="false"
+        >
+          ☰
+        </button>
+        <nav id="main-nav" class="main-nav" aria-label="Main Navigation">
+          <a href="#projects">Projects</a>
+          <a href="#about">About</a>
+          <a href="#contact">Contact</a>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero" role="banner">
+        <div class="container">
+          <h1>Small Portfolio for Extension Testing</h1>
+          <p class="tagline">
+            A compact example site, perfect for testing HTML, CSS, and JS
+            extraction.
+          </p>
+          <p class="meta">
+            Built with <strong>HTML</strong>, <strong>CSS</strong>, and
+            <strong>JavaScript</strong>
+          </p>
+        </div>
+      </section>
+
+      <section id="projects" class="projects container">
+        <h2>Featured Projects</h2>
+
+        <div class="projects-grid">
+          <article class="project" data-lang="html">
+            <h3>Project Alpha</h3>
+            <p>
+              Responsive landing page concept with simple layout components.
+            </p>
+            <a class="btn" href="#">View</a>
+          </article>
+
+          <article class="project" data-lang="css">
+            <h3>Mini Design System</h3>
+            <p>
+              Collection of CSS variables and utility styles for consistency.
+            </p>
+            <a class="btn" href="#">View</a>
+          </article>
+
+          <article class="project" data-lang="js">
+            <h3>Interactive Widget</h3>
+            <p>
+              Small JavaScript utility component showcasing simple interactions.
+            </p>
+            <a class="btn" href="#">View</a>
+          </article>
+        </div>
+      </section>
+
+      <section id="about" class="about container">
+        <h2>About Me</h2>
+        <p>
+          I'm a developer who builds clean, minimal, and easily testable
+          front‑end projects. This page is intentionally compact to help with
+          automated extraction testing.
+        </p>
+      </section>
+
+      <section id="contact" class="contact container">
+        <h2>Contact</h2>
+        <form id="contact-form" aria-label="Contact Form">
+          <label>
+            Name
+            <input type="text" name="name" required />
+          </label>
+          <label>
+            Email
+            <input type="email" name="email" required />
+          </label>
+          <label> Message </label>
+        </form>
+      </section>
+    </main>
+  </body>
+</html>
