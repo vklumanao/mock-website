@@ -1,102 +1,54 @@
-<!DOCTYPE html>
-<html lang="en">
+<!doctype html>
+<html>
   <head>
-    <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>Vicryl Lumanao — Portfolio (Test)</title>
+    <title>My Website</title>
+
+    <!-- Still missing viewport (beginner mistake) -->
     <link rel="stylesheet" href="styles.css" />
-    <meta
-      name="description"
-      content="A minimal portfolio used for testing Chrome extension HTML/CSS/JS extraction."
-    />
   </head>
+
   <body>
-    <header class="site-header">
-      <div class="container">
-        <a class="logo" href="#">Vicryl</a>
-        <button
-          id="nav-toggle"
-          aria-label="Toggle navigation"
-          aria-expanded="false"
-        >
-          ☰
-        </button>
-        <nav id="main-nav" class="main-nav" aria-label="Main Navigation">
-          <a href="#projects">Projects</a>
-          <a href="#about">About</a>
-          <a href="#contact">Contact</a>
-        </nav>
-      </div>
-    </header>
+    <h1>Welcome to My Page</h1>
+    <p>This is my first website.</p>
 
-    <main>
-      <section class="hero" role="banner">
-        <div class="container">
-          <h1>Small Portfolio for Extension Testing</h1>
-          <p class="tagline">
-            A compact example site, perfect for testing HTML, CSS, and JS
-            extraction.
-          </p>
-          <p class="meta">
-            Built with <strong>HTML</strong>, <strong>CSS</strong>, and
-            <strong>JavaScript</strong>
-          </p>
-        </div>
-      </section>
+    <p>
+      Hello! My name is John and I am learning how to create websites using HTML
+      and CSS. This page is a practice project that I made while studying web
+      design.
+    </p>
 
-      <section id="projects" class="projects container">
-        <h2>Featured Projects</h2>
+    <p>
+      I am still a beginner, so this website is very simple. In the future, I
+      want to improve the design and add more features.
+    </p>
 
-        <div class="projects-grid">
-          <article class="project" data-lang="html">
-            <h3>Project Alpha</h3>
-            <p>
-              Responsive landing page concept with simple layout components.
-            </p>
-            <a class="btn" href="#">View</a>
-          </article>
+    <div class="contact">
+      <h2>Contact Me</h2>
 
-          <article class="project" data-lang="css">
-            <h3>Mini Design System</h3>
-            <p>
-              Collection of CSS variables and utility styles for consistency.
-            </p>
-            <a class="btn" href="#">View</a>
-          </article>
+      <p>
+        If you want to contact me, you can send a message using the form below.
+        Please fill in your name, email, and message.
+      </p>
 
-          <article class="project" data-lang="js">
-            <h3>Interactive Widget</h3>
-            <p>
-              Small JavaScript utility component showcasing simple interactions.
-            </p>
-            <a class="btn" href="#">View</a>
-          </article>
-        </div>
-      </section>
+      <form id="form">
+        Name:
+        <input type="text" /><br /><br />
 
-      <section id="about" class="about container">
-        <h2>About Me</h2>
-        <p>
-          I'm a developer who builds clean, minimal, and easily testable
-          front‑end projects. This page is intentionally compact to help with
-          automated extraction testing.
-        </p>
-      </section>
+        Email:
+        <input type="text" /><br /><br />
 
-      <section id="contact" class="contact container">
-        <h2>Contact</h2>
-        <form id="contact-form" aria-label="Contact Form">
-          <label>
-            Name
-            <input type="text" name="name" required />
-          </label>
-          <label>
-            Email
-            <input type="email" name="email" required />
-          </label>
-          <label> Message </label>
-        </form>
-      </section>
-    </main>
+        Message:
+        <textarea></textarea><br /><br />
+
+        <button>Send</button>
+      </form>
+    </div>
+
+    <div class="footer">
+      <p>© My Website</p>
+      <p>Made by a beginner web developer</p>
+    </div>
+
+    <script src="script.js"></script>
   </body>
 </html>
